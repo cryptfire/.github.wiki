@@ -11,3 +11,17 @@ Welcome to the official Cryptfire wiki!
 - [Appwrite+Cryptfire](https://github.com/cryptfire/.github/wiki/Appwrite-Cryptfire)
 - [Vultr]
 - [Namecheap]
+
+## Sample Apps and Platforms
+
+### Fullstack
+
+- OpenCEX
+
+### Backend
+
+- 
+
+### Frontend
+
+- 
