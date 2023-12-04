@@ -2,21 +2,21 @@ Welcome to the official Cryptfire wiki!
 
 ## Quick start
 
-- [Cryptfire API](aa)
-- [Development Capsules](foo)
-- [Production Cluster]
+- [Cryptfire API](https://github.com/cryptfire/.github/wiki/Cryptfire-API)
+- [Development Capsules](https://github.com/cryptfire/.github/wiki/Development-Capsules)
+- [Production Cluster](https://github.com/cryptfire/.github/wiki/Production-Cluster)
 
 ## Cryptfire Stack
 
 - [Appwrite+Cryptfire](https://github.com/cryptfire/.github/wiki/Appwrite-Cryptfire)
-- [Vultr]
-- [Namecheap]
+- [Vultr](https://github.com/cryptfire/.github/wiki/Vultr)
+- [Namecheap](https://github.com/cryptfire/.github/wiki/Namecheap)
 
 ## Templates
 
 ### Fullstack
 
-- OpenCEX
+- OpenCEX: An open source, self hosted, centralized exchange, written in Python3 OpenCEX
 
 ### Backend
 
