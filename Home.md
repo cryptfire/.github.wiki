@@ -1,6 +1,6 @@
 Welcome to the official Cryptfire wiki!
 
-## Offical
+## Quick start
 
 - [Cryptfire API](aa)
 - [Development Capsules](foo)
