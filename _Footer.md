@@ -1,0 +1,1 @@
+Copyright © Cryptfire Inc. Some rights reserved.
