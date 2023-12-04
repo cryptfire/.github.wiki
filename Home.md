@@ -1,9 +1,13 @@
 Welcome to the official Cryptfire wiki!
 
-- Cryptfire API
-- Development Capsules
-- Production Cluster
-- On Appwrite
-- On Supabase
-- On Vultr
-- On Namecheap
+## Offical
+
+- [Cryptfire API](aa)
+- [Development Capsules](foo)
+- [Production Cluster]
+
+## Cryptfire Stack
+
+- [Appwrite-Cryptfire]
+- [Vultr]
+- [Namecheap]
