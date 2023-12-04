@@ -8,6 +8,6 @@ Welcome to the official Cryptfire wiki!
 
 ## Cryptfire Stack
 
-- [Appwrite-Cryptfire]
+- [Appwrite+Cryptfire]
 - [Vultr]
 - [Namecheap]
