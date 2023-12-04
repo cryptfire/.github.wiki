@@ -12,7 +12,7 @@ Welcome to the official Cryptfire wiki!
 - [Vultr]
 - [Namecheap]
 
-## Sample Apps and Platforms
+## Templates
 
 ### Fullstack
 
