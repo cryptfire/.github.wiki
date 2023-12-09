@@ -2,7 +2,16 @@ In order to be productive and faster, Cryptfire helps you with both, setting up 
 
 You can obtain a `CRYPTFIRE_API` key like this. This will grant you access to our infrastructure, as well, accelerate you in the future.
 
-`curl https://install.cryptfire.sh/key`
+```
+curl -X POST \
+     -H "Content-Type: application/json" \
+     -d '{"email": "[YOUR_EMAIL]"}' \
+     https://install.cryptfire.io/keygen
+```
+
+Followed by
+
+```curl https://install.cryptfire.io/keygen/secret/[YOUR_CODE]```
 
 Welcome!  🚀
 
