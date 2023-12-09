@@ -1,8 +1,8 @@
 In order to be productive and faster, Cryptfire helps you with both, setting up several cheap horizontal capsules for development purposes only, and setting the corresponding DNS entries; as well as, setting up a Production cluster for once its ready. 
 
-You can obtain a CRYPTFIRE_API key like this. This will grant you access to our infrastructure, as well, accelerate you in the future. We work with [Vultr](https://vultr.com) and [Namecheap](https://namecheap.com) for now.
+You can obtain a `CRYPTFIRE_API` key like this. This will grant you access to our infrastructure, as well, accelerate you in the future.
 
-`curl https://install.cryptfire.sh/key | sh`
+`curl https://install.cryptfire.sh/key`
 
 Welcome!  🚀
 
