@@ -1,0 +1,3 @@
+Our Commerical API used by the Cryptfire CLI allows you to interface directly with our MongoDB cluster and to schedule jobs in the Queue.
+
+![api](https://github.com/cryptfire/.github/assets/114028070/6a25b054-48c3-418a-9e7e-14aaf7de2f5e)
