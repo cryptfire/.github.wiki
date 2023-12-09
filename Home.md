@@ -13,16 +13,9 @@ Welcome to the official Cryptfire wiki!
 - [Vultr](https://github.com/cryptfire/.github/wiki/Vultr)
 - [Namecheap](https://github.com/cryptfire/.github/wiki/Namecheap)
 
-## Templates
+## Cryptfire Payments
 
-### Fullstack
+We supprt Stripe for Credit Card and Crypto. We are aiming to offer our own independent exchange to offer you
+best rates on Bitcoin and Ethereum.
 
-- OpenCEX: An open source, self hosted, centralized exchange, written in Python3 OpenCEX
 
-### Backend
-
-- 
-
-### Frontend
-
-- 
