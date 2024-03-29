@@ -1,1 +1,1 @@
-Copyright © Cryptfire Inc. Some rights reserved.
+Copyright © 2024 Cryptfire IC. Some rights reserved.
